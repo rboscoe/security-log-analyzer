@@ -1,0 +1,5 @@
+Jan 15 14:30:00 synthetic-lab sshd[120]: Invalid user guest from 192.0.2.20 port 54321
+Jan 15 14:30:02 synthetic-lab sshd[120]: Failed password for invalid user guest from 192.0.2.20 port 54321 ssh2
+Jan 15 14:32:00 synthetic-lab sshd[135]: Accepted publickey for demo from 2001:db8::1 port 54322 ssh2
+Jan 15 14:33:00 synthetic-lab sudo: demo : TTY=pts/0 ; PWD=/home/demo ; USER=root ; COMMAND=/usr/bin/id
+Jan 15 14:34:00 synthetic-lab useradd[201]: new user: name=demo2, UID=1010, GID=1010

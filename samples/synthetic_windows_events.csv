@@ -1,0 +1,3 @@
+TimeCreated,EventID,Computer,TargetUserName,IpAddress,Message
+2026-01-15T14:32:18Z,4625,LAB-PC01,demo.user,192.0.2.15,Synthetic failed login
+2026-01-15T14:33:00Z,4624,LAB-PC01,demo.user,192.0.2.15,Synthetic successful login

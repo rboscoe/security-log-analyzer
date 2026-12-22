@@ -1,0 +1,10 @@
+{
+  "AUTH-001": {"threshold": 5, "minutes": 5},
+  "AUTH-002": {"threshold": 10, "minutes": 5},
+  "AUTH-003": {"threshold": 5, "minutes": 10},
+  "AUTH-004": {"threshold": 5, "minutes": 10},
+  "ACCT-001": {"expected_creators": [], "expected_accounts": []},
+  "PRIV-001": {"groups": ["Administrators", "Domain Admins", "Enterprise Admins"]},
+  "PRIV-002": {"minutes": 15},
+  "AUDIT-001": {}
+}

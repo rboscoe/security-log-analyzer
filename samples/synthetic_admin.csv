@@ -1,0 +1,6 @@
+Timestamp,EventID,Computer,SubjectUserName,TargetUserName,MemberName
+2026-02-02T10:00:00Z,4720,SYNTH-LAB,demo.admin,demo.new,
+2026-02-02T10:01:00Z,4732,SYNTH-LAB,demo.admin,Administrators,demo.new
+2026-02-02T10:02:00Z,4672,SYNTH-LAB,demo.new,,
+2026-02-02T10:03:00Z,1102,SYNTH-LAB,demo.new,,
+2026-02-02T10:04:00Z,4732,SYNTH-LAB,demo.admin,Readers,demo.new

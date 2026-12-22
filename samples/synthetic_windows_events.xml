@@ -1,0 +1,18 @@
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <!-- Synthetic Windows security events -->
+  <Event>
+    <System><EventID>4625</EventID><TimeCreated SystemTime="2026-01-15T14:32:18Z"/><Computer>LAB-PC01</Computer></System>
+    <EventData>
+      <Data Name="TargetUserName">demo.user</Data>
+      <Data Name="IpAddress">192.0.2.15</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System><EventID>4732</EventID><TimeCreated SystemTime="2026-01-15T15:00:00Z"/><Computer>LAB-PC01</Computer></System>
+    <EventData>
+      <Data Name="SubjectUserName">demo.admin</Data>
+      <Data Name="TargetUserName">Administrators</Data>
+      <Data Name="MemberName">demo.user</Data>
+    </EventData>
+  </Event>
+</Events>
